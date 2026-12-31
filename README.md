@@ -64,9 +64,7 @@ The following table lists the third-party packages imported by the available not
 | Figure 4G–I (single-neuron load tuning) | numpy, scipy, pandas, matplotlib, statsmodels, nixio |
 | Figure 5C–H (dPCA and HMM) | numpy, scipy, pandas, matplotlib, scikit-learn, dPCA, hmmlearn, scikit-posthocs, torch |
 | Figure 6A–B | numpy, scipy, pandas, matplotlib, scikit-learn, nixio |
-| CCG helper library (`ccg_lib.py`) | numpy, scipy |
-| Final WM control analyses (`WM_final_analyses`, `wm_lib.py`) | numpy, scipy, matplotlib, scikit-learn, hmmlearn |
-| DS2-only graded load and shuffle controls (`WM_controls_ds2.ipynb`) | numpy, scipy, matplotlib, scikit-learn |
+| Figure 6C–F | numpy, scipy, matplotlib, scikit-learn |
 
 The full installation command covers all packages listed above. A CPU environment is sufficient for the inspected SVM, dPCA, HMM and CPU CCG analyses. If running a separate CUDA-based CCG implementation, install a PyTorch build compatible with the system's GPU and driver.
 
