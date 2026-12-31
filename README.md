@@ -43,7 +43,6 @@ Alternatively, open the notebooks in VS Code or Jupyter Notebook and select the 
 | `hmmlearn` | Gaussian hidden Markov models |
 | `h5py` | HDF5 data access |
 | `nixio` | NIX-format electrophysiology data access |
-| `torch` | PyTorch; imported by the Figure 5C–H notebook |
 | `jupyterlab`, `ipykernel` | Running the Jupyter notebooks |
 
 The package names `scikit-learn` and `scikit-posthocs` are installed using their pip names but imported as `sklearn` and `scikit_posthocs`, respectively. Standard Python modules (e.g., `os`, `pathlib`, `pickle`, `json`, `glob`, `re`, `itertools`, `collections`, `io`, and `gzip`) do not require separate installation.
