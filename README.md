@@ -66,8 +66,7 @@ The following table lists the third-party packages imported by the available not
 | Figure 6A–B | numpy, scipy, pandas, matplotlib, scikit-learn, nixio |
 | Figure 6C–F | numpy, scipy, matplotlib, scikit-learn |
 
-The full installation command covers all packages listed above. A CPU environment is sufficient for the inspected SVM, dPCA, HMM and CPU CCG analyses. If running a separate CUDA-based CCG implementation, install a PyTorch build compatible with the system's GPU and driver.
-
+The full installation command covers all packages listed above. A CPU environment is sufficient for the inspected SVM, dPCA and HMM analyses. 
 ## 4. Check the installation
 
 Run the following in a notebook cell:
